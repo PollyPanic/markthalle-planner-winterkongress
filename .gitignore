@@ -7,3 +7,8 @@ data/*.json
 !data/schedule.example.json
 data/*.xml
 data/*backup*
+
+data/archive_2026/
+
+*.old
+migrate_json_schema.py
