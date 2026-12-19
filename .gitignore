@@ -1,0 +1,9 @@
+﻿venv/
+__pycache__/
+*.pyc
+*.log
+.env
+data/*.json
+!data/schedule.example.json
+data/*.xml
+data/*backup*

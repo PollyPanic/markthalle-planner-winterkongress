@@ -1,0 +1,159 @@
+{
+  "schedule": {
+    "version": "3.10",
+    "conference": {
+      "acronym": "wk27",
+      "title": "Programm Shedhalle Winterkongress 2027",
+      "start": "2027-03-05",
+      "end": "2027-03-06",
+      "daysCount": 2,
+      "timeslot_duration": "00:15",
+      "days": [
+        {
+          "index": 1,
+          "date": "2027-03-05",
+          "day_start": "2027-03-05T18:00:00+01:00",
+          "day_end": "2027-03-05T23:30:00+01:00",
+          "rooms": {
+            "SoS-Kubus": [
+              {
+                "guid": "c26c252d-31ef-4ed4-8d6d-a6640b9c3a38",
+                "id": 1797701688,
+                "date": "2027-03-05T19:00:00+01:00",
+                "start": "19:00",
+                "duration": "00:30",
+                "room": "SoS-Kubus",
+                "room_details": "SoS-Kubus",
+                "slug": "test-vortrag-kurz",
+                "url": "",
+                "title": "Testtitel: Kurzer Beispiel-Vortrag",
+                "subtitle": "",
+                "track": "timed",
+                "type": "talk",
+                "language": "de",
+                "abstract": "Kurzbeschreibung für den Test-Vortrag...",
+                "description": "Testbeschreibung: Kurzer Input zu einem beliebigen Thema mit anschliessenden Fragen.",
+                "persons": [
+                  {
+                    "name": "Testfred Probiermann",
+                    "public_name": "Testfred Probiermann",
+                    "guid": "c7b1d680-cf37-42cc-a586-562301bd6375"
+                  }
+                ],
+                "links": [],
+                "attachments": [],
+                "do_not_record": true
+              },
+              {
+                "guid": "2f84a2d0-df05-4e7d-ad30-2ef64065d8ba",
+                "id": 1797701765,
+                "date": "2027-03-05T21:15:00+01:00",
+                "start": "21:15",
+                "duration": "00:30",
+                "room": "SoS-Kubus",
+                "room_details": "SoS-Kubus (Tische)",
+                "slug": "test-workshop-sos-kubus",
+                "url": "",
+                "title": "Test-Workshop: Gemeinsam etwas ausprobieren",
+                "subtitle": "",
+                "track": "timed",
+                "type": "hands-on",
+                "language": "de",
+                "abstract": "Kurzbeschreibung für den Test-Workshop...",
+                "description": "Testbeschreibung: Praktischer Workshop im SoS-Kubus – Laptop oder Notizblock mitbringen.",
+                "persons": [
+                  {
+                    "name": "Testina Testreich",
+                    "public_name": "Testina Testreich",
+                    "guid": "e0c5a819-91eb-4135-abe7-72cd92b75b22"
+                  }
+                ],
+                "links": [],
+                "attachments": [],
+                "do_not_record": true
+              }
+            ],
+            "Shedhalle": [
+              {
+                "guid": "d9132185-598e-43e6-b7a8-b5896eeca28c",
+                "id": 1797702143,
+                "date": "2027-03-05T19:15:00+01:00",
+                "start": "19:15",
+                "duration": "00:30",
+                "room": "Shedhalle",
+                "room_details": "Lounge",
+                "slug": "test-diskussionsrunde",
+                "url": "",
+                "title": "Testtitel: Offene Diskussionsrunde",
+                "subtitle": "",
+                "track": "timed",
+                "type": "discussion",
+                "language": "de",
+                "abstract": "Kurzbeschreibung für die Test-Diskussion...",
+                "description": "Testbeschreibung: Lockere Gesprächsrunde zum Austausch über aktuelle Fragen.",
+                "persons": [
+                  {
+                    "name": "Testobias Testperson",
+                    "public_name": "Testobias Testperson",
+                    "guid": "0407f552-547f-4eb9-880d-c228d35ee732"
+                  }
+                ],
+                "links": [],
+                "attachments": [],
+                "do_not_record": true
+              },
+              {
+                "guid": "9f373f61-24d0-4a3e-b3d1-3c49cee7b864",
+                "id": 1797703042,
+                "date": "2027-03-05T18:00:00+01:00",
+                "start": "18:00",
+                "duration": "05:00",
+                "room": "Shedhalle",
+                "room_details": "Eingangsbereich",
+                "slug": "test-ausstellung-shedhalle",
+                "url": "",
+                "title": "Test-Ausstellung: Begleitende Installation",
+                "subtitle": "",
+                "track": "permanent",
+                "type": "exhibition",
+                "language": "de",
+                "abstract": "Kurzbeschreibung für die Test-Ausstellung...",
+                "description": "Testbeschreibung: Dauerhafte Ausstellung während der Öffnungszeiten – jederzeit vorbeischauen.",
+                "persons": [
+                  {
+                    "name": "Studio Platzhalter",
+                    "public_name": "Studio Platzhalter",
+                    "guid": "ece94504-117c-4621-9281-9c7b0a5564be"
+                  }
+                ],
+                "links": [],
+                "attachments": [],
+                "do_not_record": true
+              }
+            ]
+          }
+        },
+        {
+          "index": 2,
+          "date": "2027-03-06",
+          "day_start": "2027-03-06T10:00:00+01:00",
+          "day_end": "2027-03-06T20:00:00+01:00",
+          "rooms": {
+            "SoS-Kubus": [],
+            "Shedhalle": []
+          }
+        }
+      ],
+      "rooms": [
+        {
+          "name": "SoS-Kubus",
+          "guid": "a65932be-24bb-45c5-99c6-ed960392f40c"
+        },
+        {
+          "name": "Shedhalle",
+          "guid": "725097a5-a7a3-43dc-81b3-505573907332"
+        }
+      ]
+    }
+  }
+}

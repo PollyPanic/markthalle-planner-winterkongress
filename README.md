@@ -1,0 +1,10 @@
+﻿# Winterkongress SoS-/Markthalle App
+
+Flask/Dash-App für Programm in der Shedhalle inkl. Self Organized Sessions (JSON).
+
+- `pip install -r requirements.txt` (venv)
+- `data/schedule.example.json` nach `data/schedule.json` kopieren und anpassen
+- starten (via WSGI / Apache / Reverse Proxy)
+
+Achtung: Beiträge, die länger als 4 Std. dauern, landen automatisch bei "Ausstellung und Infostände". 
+
