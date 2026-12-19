@@ -7,4 +7,6 @@ Flask/Dash-App für Programm in der Shedhalle inkl. Self Organized Sessions (JSO
 - starten (via WSGI / Apache / Reverse Proxy)
 
 Achtung: Beiträge, die länger als 4 Std. dauern, landen automatisch bei "Ausstellung und Infostände". 
+Achtung Teil 2: Evtl. Pfade checken ^^ 
+Aktuelles json mit Beiträgen via Website verfügbar (those who know...)
 
